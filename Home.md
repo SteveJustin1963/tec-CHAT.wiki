@@ -204,4 +204,4 @@ Regular expression rules are used to identify patterns in text. In the context o
 5. https://github.com/google-research/text-to-text-transfer-transformer
 6. https://www.itbusinessedge.com/development/what-is-gpt-3/
 7. https://towardsai.net/p/nlp/natural-language-processing-nlp-with-python-tutorial-for-beginners-1f54e610a1a0
-8. 
+8. https://towardsdatascience.com/introduction-to-natural-language-processing-for-noobs-8f47d0a27fcc
